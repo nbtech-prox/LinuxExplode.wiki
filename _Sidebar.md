@@ -1,5 +1,7 @@
 **LINUX EXPLODE**
 
+**Idiomas / Languages:** [Português](Home) · [English](Home-en)
+
 - [Início](Home)
 - [Instalar](Instalar)
 - [Primeiros passos](Primeiros-passos)

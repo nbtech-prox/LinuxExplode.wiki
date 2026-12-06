@@ -1,4 +1,1 @@
-LINUX EXPLODE 0.20.16 · [Repositório](https://github.com/nbtech-prox/LinuxExplode) ·
-[Releases](https://github.com/nbtech-prox/LinuxExplode/releases) ·
-[Licença MIT](https://github.com/nbtech-prox/LinuxExplode/blob/main/LICENSE) ·
-Interface em português, espanhol e inglês
+LINUX EXPLODE 0.20.18 · [Repositório](https://github.com/nbtech-prox/LinuxExplode) · [Releases](https://github.com/nbtech-prox/LinuxExplode/releases) · [Licença MIT](https://github.com/nbtech-prox/LinuxExplode/blob/main/LICENSE) · Interface em português, espanhol e inglês · Interface in Portuguese, Spanish and English
